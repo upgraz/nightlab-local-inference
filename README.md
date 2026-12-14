@@ -16,6 +16,9 @@ Independent observational research on local language-model inference using an RT
 
 ## Read and explore
 
+- [Hugging Face benchmark dataset](https://huggingface.co/datasets/tripax/nightlab-local-inference-benchmarks)
+- [LinkedIn research announcement](https://www.linkedin.com/feed/update/urn:li:activity:7538204993581907968/)
+
 - [Online interactive dashboard](https://upgraz.github.io/nightlab-local-inference/NightLab-Dashboard.html)
 - [Zenodo publication](https://doi.org/10.5281/zenodo.25188623)
 
