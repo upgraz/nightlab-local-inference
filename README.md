@@ -1,5 +1,7 @@
 # NightLab — How far can an 8 GB GPU go?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25188623.svg)](https://doi.org/10.5281/zenodo.25188623)
+
 **Research Report v1.0 · 14 December 2026 · Tom Goossens**
 
 Independent observational research on local language-model inference using an RTX 3060 Ti (8 GB VRAM), Ryzen 7 5700X3D, and 32 GB DDR4 RAM. This is the first public edition, not peer-reviewed research or a universal engine leaderboard.
@@ -13,6 +15,9 @@ Independent observational research on local language-model inference using an RT
 - Three historical 16K reasoning-budget profiles show a rise from 6 to 9 original PASS grades out of 16 tasks; five results per profile require review. Median recorded elapsed time increases from 0.604 to 12.788 seconds. This is an observational comparison of archived configurations.
 
 ## Read and explore
+
+- [Online interactive dashboard](https://upgraz.github.io/nightlab-local-inference/NightLab-Dashboard.html)
+- [Zenodo publication](https://doi.org/10.5281/zenodo.25188623)
 
 - [Full report (PDF)](NightLab-Research-Report-v1.0.pdf)
 - [Offline dashboard](NightLab-Dashboard.html) — download and open locally, no network required.
@@ -29,6 +34,6 @@ No private database, original prompts/answers, raw logs, source model weights, e
 
 ## Citation
 
-Goossens, T. (2026). *NightLab: How far can an 8 GB GPU go? A study of local AI inference on consumer hardware*, v1.0, 14 December 2026. Add the repository URL or DOI after release.
+Goossens, T. (2026). *NightLab: How far can an 8 GB GPU go? A study of local AI inference on consumer hardware*, v1.0, 14 December 2026. [10.5281/zenodo.25188623](https://doi.org/10.5281/zenodo.25188623).
 
 Copyright and licensing: the author-owned report, benchmark data and documentation are licensed under CC BY 4.0; the original dashboard code and numerical checking script under MIT. See [LICENSE.md](LICENSE.md). Third-party rights remain unaffected.

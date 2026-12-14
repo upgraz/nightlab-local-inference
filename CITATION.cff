@@ -6,3 +6,6 @@ authors:
     given-names: Tom
 version: "1.0"
 date-released: 2026-12-14
+doi: "10.5281/zenodo.25188623"
+url: "https://doi.org/10.5281/zenodo.25188623"
+repository-code: "https://github.com/upgraz/nightlab-local-inference"
