@@ -1,0 +1,10 @@
+engine,model,profile,context,recorded_decode_tps,recorded_api_tps,recorded_elapsed_s
+edge0,35b,,4096,9.90039892667435,,24.938
+ik_llama.cpp,qwen25,,4096,76.27,,
+ik_llama.cpp,qwen3,,4096,69.92,,
+exllamav3,qwen3-exl3,,4096,52.13497713225665,,2.2743789999949517
+colibri,qwen36-35b,colibri-qwen36-ram10,4096,,3.813750303365439,
+colibri,qwen36-35b,colibri-qwen36-ram12,4096,,7.125275294729768,
+freetoken,qwen25-7b,,1024,,64.25435042241591,1.7275094879999957
+freetoken,qwen3-8b,,1024,,63.24295487384723,1.7551362080000104
+freetoken,qwen35-9b,,1024,,57.61323056884654,1.9266407889999757

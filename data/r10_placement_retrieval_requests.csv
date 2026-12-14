@@ -1,0 +1,8 @@
+profile,test,context,prompt_tokens,completion_tokens,prefill_ms,decode_ms,decode_tps,request_seconds,exact_answer,configured_power_limit_w,source_member,member_sha256,row_no
+llama-qwen35-placement-c4096-g24-think0,speed1,4096,38,113,314.533,5171.554,21.65693329316488,5.5,True,140,R10-FINAL-results.json,18a5d8ab5350fa90509ece85f4fa65e1cbaafd26e464e76b511dddfe0fa89429,16
+llama-qwen35-placement-c4096-g0-think0,speed1,4096,38,113,759.453,17478.782,6.407769145470205,18.25,True,140,R10-FINAL-results.json,18a5d8ab5350fa90509ece85f4fa65e1cbaafd26e464e76b511dddfe0fa89429,19
+llama-qwen35-context-c4096-g99-think0,retrieval-240,4096,3845,14,2456.766,215.514,60.32090722644469,2.7030000000086147,True,140,R10-FINAL-results.json,18a5d8ab5350fa90509ece85f4fa65e1cbaafd26e464e76b511dddfe0fa89429,22
+llama-qwen35-context-c8192-g99-think0,retrieval-480,8192,7665,14,4842.845,221.945,58.573069904706124,5.0939999999973224,True,140,R10-FINAL-results.json,18a5d8ab5350fa90509ece85f4fa65e1cbaafd26e464e76b511dddfe0fa89429,23
+llama-qwen35-context-c16384-g99-think0,retrieval-960,16384,15295,14,9918.91,231.569,56.13877505192837,10.156000000002678,True,140,R10-FINAL-results.json,18a5d8ab5350fa90509ece85f4fa65e1cbaafd26e464e76b511dddfe0fa89429,24
+llama-qwen35-context-c32768-g99-think0,retrieval-1920,32768,30555,14,21431.623,263.909,49.259403809646514,21.702999999994063,True,140,R10-FINAL-results.json,18a5d8ab5350fa90509ece85f4fa65e1cbaafd26e464e76b511dddfe0fa89429,25
+llama-qwen35-c4096-g99-think0,speed1,4096,38,113,239.015,1854.434,60.395786531092504,2.1089999999967404,True,140,R10-FINAL-results.json,c96f1d660b44ca3b9869a3da40c3794c7faec572f82b5f0d321105be5787122e,0

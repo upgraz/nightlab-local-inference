@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite this report."
+title: "NightLab: How far can an 8 GB GPU go? A study of local AI inference on consumer hardware"
+authors:
+  - family-names: Goossens
+    given-names: Tom
+version: "1.0"
+date-released: 2026-12-14

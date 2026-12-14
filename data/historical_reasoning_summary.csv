@@ -1,0 +1,4 @@
+model,n,passed,failed,review,median_recorded_elapsed_s,median_recorded_decode_tps
+9B-16K-Think0,16,6,5,5,0.604,62.75821761730373
+9B-16K-Think128,16,7,4,5,2.7104999999999997,63.25847733052109
+9B-16K-Think768,16,9,2,5,12.7875,62.917557852219105
